@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>Contacto - Perfumes GNZ</title>
+  </head>
+  <body>
+    <header class="header">
+      <p class="header__logo">
+        <a href="../index.html">
+          <img src="../img/logo-gnz.png" alt="Perfumes GNZ Logo" />
+        </a>
+      </p>
+      <nav class="header__nav">
+        <ul>
+          <li>
+            <a href="../index.html">Home</a>
+          </li>
+          <li>
+            <a href="contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a href="carrito.html" class="carrito-icono">
+              🛒 <span id="contador-carrito" class="contador-carrito">0</span>
+            </a> 
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="seccion-contacto">
+        <h1 class="titulo-contacto">Contacto</h1>
+        <form
+          class="form"
+          action="https://formspree.io/f/mkgvanpp"
+          method="POST"
+        >
+          <div class="campo-form">
+            <label for="nombre">Nombre Completo:</label>
+            <input id="nombre" type="text" name="nombre" required />
+          </div>  
+          
+          <div class="campo-form">
+            <label for="email">Correo Electrónico:</label>
+            <input id="email" type="email" name="email" required />
+          </div>
+
+          <div class="campo-form">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="message" required></textarea>
+          </div>
+
+          <input type="hidden" name="subject" value="Contacto desde Perfumes GNZ" />
+
+          <button type="submit">Enviar Mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Síguenos en nuestras redes sociales</p>
+      <nav>
+        <ul>
+          <li><a href="#"><img src="../img/whatsapp-chico(2).png" alt="WhatsApp" /></a></li>
+          <li><a href="#"><img src="../img/instagram-chiquito.png" alt="Instagram" /></a></li>
+          <li><a href="#"><img src="../img/YouTube_23392.png" alt="YouTube" /></a></li>
+          <li><a href="#"><img src="../img/tik-tok-chiquito(1).png" alt="TikTok" /></a></li>
+          <li><a href="#"><img src="../img/facebook-chico.png" alt="Facebook" /></a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script type="module" src="../js/contacto.js"></script>
+  </body>
+</html>

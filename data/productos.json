@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "nombre": "Asad Lattafa",
+        "descripcion": "Fragancia oriental con notas amaderadas y especiadas",
+        "precio": 100,
+        "genero": "Masculino",
+        "volumen": "100ml",
+        "familiaOlfativa": "Oriental",
+        "imagen": "./img/asad-lattafa.jpg"
+    },
+    {
+        "id": "2",
+        "nombre": "Fahrenheit Dior",
+        "descripcion": "Fragancia cálida con notas amaderadas y cuero",
+        "precio": 200,
+        "genero": "Masculino",
+        "volumen": "100ml",
+        "familiaOlfativa": "Amaderado",
+        "imagen": "./img/fahrenheit-dior.jpg"
+    },
+    {
+        "id": "3",
+        "nombre": "Le Male Jean Paul Gaultier",
+        "descripcion": "Fragancia aromática con lavanda y vainilla irresistible",
+        "precio": 150,
+        "genero": "Masculino",
+        "volumen": "125ml",
+        "familiaOlfativa": "Oriental",
+        "imagen": "./img/lemale-gaultier.jpg"
+    },
+    {
+        "id": "4",
+        "nombre": "Sauvage Dior",
+        "descripcion": "Fragancia fresca con notas especiadas y amaderadas",
+        "precio": 200,
+        "genero": "Masculino",
+        "volumen": "100ml",
+        "familiaOlfativa": "Aromático",
+        "imagen": "./img/sauvage-dior.jpg"
+    }
+]
